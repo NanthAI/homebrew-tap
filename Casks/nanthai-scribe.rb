@@ -1,6 +1,6 @@
 cask "nanthai-scribe" do
-  version "0.1.4"
-  sha256 "c01df87d47d294f5cd723c4098971c39fbdcea942cf78f87885dbd31f66e1504"
+  version "0.2.0"
+  sha256 "df9e10147053106aa699f3d836a521a8e7015f0fdea7e4c995577731b18aa140"
 
   url "https://github.com/thevarsek/nanthai-scribe-oss/releases/download/v#{version}/NanthAi-Scribe-#{version}.dmg"
   name "NanthAi Scribe"
@@ -17,6 +17,7 @@ cask "nanthai-scribe" do
   depends_on macos: :tahoe
 
   app "NanthAi Scribe.app"
+  binary "#{appdir}/NanthAi Scribe.app/Contents/MacOS/scribe"
 
   zap trash: [
     "~/Library/Application Support/NanthAi Scribe",

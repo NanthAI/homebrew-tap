@@ -2,7 +2,7 @@ cask "nanthai-scribe" do
   version "0.2.0"
   sha256 "df9e10147053106aa699f3d836a521a8e7015f0fdea7e4c995577731b18aa140"
 
-  url "https://github.com/thevarsek/nanthai-scribe-oss/releases/download/v#{version}/NanthAi-Scribe-#{version}.dmg"
+  url "https://github.com/NanthAI/scribe-releases/releases/download/v#{version}/NanthAi-Scribe-#{version}.dmg"
   name "NanthAi Scribe"
   desc "On-device dictation, meeting transcription and rewriting"
   homepage "https://scribe.nanthai.tech/"

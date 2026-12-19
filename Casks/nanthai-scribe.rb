@@ -1,6 +1,6 @@
 cask "nanthai-scribe" do
-  version "0.2.1"
-  sha256 "3acbc2956c1be1bddb2a3da9ad5bf4097632470509195b53dffcb0065922f68d"
+  version "0.2.2"
+  sha256 "d4c88627b810a782b82ea862ff15a25a06b6ddd4b0f4e8607cae331dca8f19a2"
 
   url "https://github.com/NanthAI/scribe-releases/releases/download/v#{version}/NanthAi-Scribe-#{version}.dmg"
   name "NanthAi Scribe"
